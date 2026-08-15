@@ -1,0 +1,12 @@
+{
+  "repos": [
+    {
+      "name": "the-last-bundler",
+      "url": "https://github.com/willowsoftstudio/the-last-bundler-on-the-left.git"
+    },
+    {
+      "name": "paws-and-effect",
+      "url": "https://github.com/willowsoftstudio/paws-and-effect.git"
+    }
+  ]
+}

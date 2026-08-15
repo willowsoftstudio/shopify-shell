@@ -1,0 +1,3 @@
+# Force Nx to scan the gitignored apps folder for project discovery
+!apps
+!apps/**

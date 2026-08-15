@@ -1,0 +1,22 @@
+{
+  "name": "@mono/shell",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "init": "make init",
+    "pull": "make pull",
+    "status": "make status",
+    "build": "nx run-many -t build",
+    "test": "nx run-many -t test",
+    "lint": "nx run-many -t lint",
+    "dev": "make dev",
+    "deploy": "make deploy",
+    "test:e2e": "make test-e2e",
+    "db:push": "make db-push",
+    "db:seed": "make db-seed"
+  },
+  "devDependencies": {
+    "nx": "19.8.14",
+    "typescript": "^5.4.5"
+  }
+}
